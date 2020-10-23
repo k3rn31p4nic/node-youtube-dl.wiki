@@ -1,0 +1,1 @@
+- Removed `--dump-json` as the default arg as it created conflict when it was not required.
